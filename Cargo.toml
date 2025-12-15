@@ -13,6 +13,8 @@ time in order to be used in Cargo build scripts.
 keywords = ["build-dependencies", "windows", "macos", "linux"]
 categories = ["development-tools::build-utils"]
 
+include = ["README.md", "CHANGELOG.md", "LICENSE-APACHE", "LICENSE-MIT", "src/**/*.rs"]
+
 [dependencies]
 
 [dev-dependencies]
