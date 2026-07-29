@@ -2,28 +2,28 @@ Package: openssl
 Version: 1.0.2o-3
 Architecture: x64-windows
 Multi-Arch: same
-Description: OpenSSL is an open source project that provides a robust, commercial-grade, and full-featured toolkit for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols. It is also a general-purpose cryptography library.
+Description: d
 Status: install ok installed
 
 Package: liblzma
 Version: 5.2.3-2
 Architecture: x64-windows
 Multi-Arch: same
-Description: Compression library with an API similar to that of zlib.
+Description: d
 Status: install ok installed
 
 Package: icu
 Version: 61.1-1
 Architecture: x64-windows
 Multi-Arch: same
-Description: Mature and widely used Unicode and localization library.
+Description: d
 Status: install ok installed
 
 Package: zlib
 Version: 1.2.11-3
 Architecture: x64-windows
 Multi-Arch: same
-Description: A compression library
+Description: d
 Status: install ok installed
 
 Package: libevent
@@ -31,21 +31,21 @@ Version: 2.1.8-3
 Depends: openssl
 Architecture: x64-windows
 Multi-Arch: same
-Description: An event notification library
+Description: d
 Status: install ok installed
 
 Package: lz4
 Version: 1.8.2
 Architecture: x64-windows
 Multi-Arch: same
-Description: Lossless compression algorithm, providing compression speed at 400 MB/s per core.
+Description: d
 Status: install ok installed
 
 Package: boost-vcpkg-helpers
 Version: 4
 Architecture: x64-windows
 Multi-Arch: same
-Description: a set of vcpkg-internal scripts used to modularize boost
+Description: d
 Status: install ok installed
 
 Package: boost-config
@@ -53,7 +53,7 @@ Version: 1.67.0
 Depends: boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost config module
+Description: d
 Status: install ok installed
 
 Package: boost-assert
@@ -61,7 +61,7 @@ Version: 1.67.0
 Depends: boost-config, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost assert module
+Description: d
 Status: install ok installed
 
 Package: boost-compatibility
@@ -69,7 +69,7 @@ Version: 1.67.0
 Depends: boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost compatibility module
+Description: d
 Status: install ok installed
 
 Package: boost-detail
@@ -77,7 +77,7 @@ Version: 1.67.0
 Depends: boost-compatibility, boost-config, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost detail module
+Description: d
 Status: install ok installed
 
 Package: boost-throw-exception
@@ -85,7 +85,7 @@ Version: 1.67.0
 Depends: boost-config, boost-detail, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost throw_exception module
+Description: d
 Status: install ok installed
 
 Package: boost-core
@@ -93,7 +93,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost core module
+Description: d
 Status: install ok installed
 
 Package: boost-static-assert
@@ -101,7 +101,7 @@ Version: 1.67.0
 Depends: boost-config, boost-detail, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost static_assert module
+Description: d
 Status: install ok installed
 
 Package: boost-integer
@@ -109,7 +109,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-compatibility, boost-config, boost-core, boost-detail, boost-static-assert, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost integer module
+Description: d
 Status: install ok installed
 
 Package: boost-move
@@ -117,7 +117,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-detail, boost-integer, boost-static-assert, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost move module
+Description: d
 Status: install ok installed
 
 Package: boost-preprocessor
@@ -125,7 +125,7 @@ Version: 1.67.0
 Depends: boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost preprocessor module
+Description: d
 Status: install ok installed
 
 Package: boost-predef
@@ -133,7 +133,7 @@ Version: 1.67.0
 Depends: boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost predef module
+Description: d
 Status: install ok installed
 
 Package: boost-type-traits
@@ -141,7 +141,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-static-assert, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost type_traits module
+Description: d
 Status: install ok installed
 
 Package: boost-mpl
@@ -149,7 +149,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-predef, boost-preprocessor, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost mpl module
+Description: d
 Status: install ok installed
 
 Package: boost-utility
@@ -157,7 +157,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-integer, boost-preprocessor, boost-static-assert, boost-throw-exception, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost utility module
+Description: d
 Status: install ok installed
 
 Package: boost-optional
@@ -165,7 +165,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-core, boost-detail, boost-move, boost-mpl, boost-static-assert, boost-throw-exception, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost optional module
+Description: d
 Status: install ok installed
 
 Package: boost-modular-build-helper
@@ -179,14 +179,14 @@ Version: 1.67.0
 Depends: boost-config, boost-integer, boost-predef, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost winapi module
+Description: d
 Status: install ok installed
 
 Package: boost-build
 Version: 1.67.0
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost.Build
+Description: d
 Status: install ok installed
 
 Package: boost-system
@@ -194,7 +194,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-config, boost-core, boost-integer, boost-modular-build-helper, boost-predef, boost-utility, boost-vcpkg-helpers, boost-winapi
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost system module
+Description: d
 Status: install ok installed
 
 Package: boost-concept-check
@@ -202,7 +202,7 @@ Version: 1.67.0
 Depends: boost-config, boost-mpl, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost concept_check module
+Description: d
 Status: install ok installed
 
 Package: boost-array
@@ -210,7 +210,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-core, boost-detail, boost-static-assert, boost-throw-exception, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost array module
+Description: d
 Status: install ok installed
 
 Package: boost-smart-ptr
@@ -218,7 +218,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-core, boost-detail, boost-integer, boost-move, boost-predef, boost-static-assert, boost-throw-exception, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost smart_ptr module
+Description: d
 Status: install ok installed
 
 Package: boost-tuple
@@ -226,7 +226,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-static-assert, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost tuple module
+Description: d
 Status: install ok installed
 
 Package: boost-exception
@@ -234,7 +234,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-config, boost-core, boost-modular-build-helper, boost-smart-ptr, boost-tuple, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost exception module
+Description: d
 Status: install ok installed
 
 Package: boost-bind
@@ -242,7 +242,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost bind module
+Description: d
 Status: install ok installed
 
 Package: boost-typeof
@@ -250,7 +250,7 @@ Version: 1.67.0
 Depends: boost-config, boost-mpl, boost-preprocessor, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost typeof module
+Description: d
 Status: install ok installed
 
 Package: boost-container-hash
@@ -258,7 +258,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-compatibility, boost-config, boost-core, boost-detail, boost-integer, boost-static-assert, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost container_hash module
+Description: d
 Status: install ok installed
 
 Package: boost-type-index
@@ -266,7 +266,7 @@ Version: 1.67.0
 Depends: boost-config, boost-container-hash, boost-core, boost-mpl, boost-preprocessor, boost-smart-ptr, boost-static-assert, boost-throw-exception, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost type_index module
+Description: d
 Status: install ok installed
 
 Package: boost-function
@@ -274,7 +274,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-core, boost-detail, boost-integer, boost-mpl, boost-preprocessor, boost-type-index, boost-typeof, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost function module
+Description: d
 Status: install ok installed
 
 Package: boost-functional
@@ -282,7 +282,7 @@ Version: 1.67.0
 Depends: boost-config, boost-mpl, boost-typeof, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost functional module
+Description: d
 Status: install ok installed
 
 Package: boost-function-types
@@ -290,7 +290,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-mpl, boost-preprocessor, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost function_types module
+Description: d
 Status: install ok installed
 
 Package: boost-fusion
@@ -298,7 +298,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-functional, boost-function-types, boost-mpl, boost-preprocessor, boost-static-assert, boost-tuple, boost-typeof, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost fusion module
+Description: d
 Status: install ok installed
 
 Package: boost-iterator
@@ -306,7 +306,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-compatibility, boost-concept-check, boost-config, boost-core, boost-detail, boost-function-types, boost-fusion, boost-mpl, boost-optional, boost-static-assert, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost iterator module
+Description: d
 Status: install ok installed
 
 Package: boost-regex
@@ -314,7 +314,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-compatibility, boost-concept-check, boost-config, boost-container-hash, boost-core, boost-detail, boost-functional, boost-integer, boost-iterator, boost-modular-build-helper, boost-mpl, boost-smart-ptr, boost-static-assert, boost-throw-exception, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost regex module
+Description: d
 Status: install ok installed
 
 Package: boost-range
@@ -322,7 +322,7 @@ Version: 1.67.0
 Depends: boost-array, boost-assert, boost-concept-check, boost-config, boost-core, boost-detail, boost-functional, boost-integer, boost-iterator, boost-mpl, boost-optional, boost-preprocessor, boost-regex, boost-static-assert, boost-tuple, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost range module
+Description: d
 Status: install ok installed
 
 Package: boost-intrusive
@@ -330,7 +330,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-core, boost-functional, boost-move, boost-static-assert, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost intrusive module
+Description: d
 Status: install ok installed
 
 Package: boost-container
@@ -338,7 +338,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-config, boost-core, boost-functional, boost-integer, boost-intrusive, boost-modular-build-helper, boost-move, boost-static-assert, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost container module
+Description: d
 Status: install ok installed
 
 Package: boost-unordered
@@ -346,7 +346,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-compatibility, boost-config, boost-container, boost-core, boost-detail, boost-functional, boost-move, boost-predef, boost-preprocessor, boost-smart-ptr, boost-throw-exception, boost-tuple, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost unordered module
+Description: d
 Status: install ok installed
 
 Package: boost-algorithm
@@ -354,7 +354,7 @@ Version: 1.67.0
 Depends: boost-array, boost-assert, boost-bind, boost-concept-check, boost-config, boost-core, boost-detail, boost-exception, boost-function, boost-iterator, boost-mpl, boost-range, boost-regex, boost-static-assert, boost-throw-exception, boost-tuple, boost-type-traits, boost-unordered, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost algorithm module
+Description: d
 Status: install ok installed
 
 Package: boost-atomic
@@ -362,7 +362,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-config, boost-integer, boost-modular-build-helper, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost atomic module
+Description: d
 Status: install ok installed
 
 Package: boost-lambda
@@ -370,7 +370,7 @@ Version: 1.67.0
 Depends: boost-bind, boost-config, boost-detail, boost-mpl, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost lambda module
+Description: d
 Status: install ok installed
 
 Package: boost-numeric-conversion
@@ -378,7 +378,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-integer, boost-preprocessor, boost-throw-exception, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost numeric_conversion module
+Description: d
 Status: install ok installed
 
 Package: boost-lexical-cast
@@ -386,7 +386,7 @@ Version: 1.67.0
 Depends: boost-array, boost-assert, boost-compatibility, boost-config, boost-container, boost-core, boost-detail, boost-integer, boost-mpl, boost-numeric-conversion, boost-range, boost-static-assert, boost-throw-exception, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost lexical_cast module
+Description: d
 Status: install ok installed
 
 Package: boost-math
@@ -394,7 +394,7 @@ Version: 1.67.0
 Depends: boost-array, boost-assert, boost-atomic, boost-build, boost-compatibility, boost-concept-check, boost-config, boost-core, boost-detail, boost-fusion, boost-integer, boost-lambda, boost-lexical-cast, boost-modular-build-helper, boost-mpl, boost-predef, boost-range, boost-static-assert, boost-throw-exception, boost-tuple, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost math module
+Description: d
 Status: install ok installed
 
 Package: boost-polygon
@@ -402,7 +402,7 @@ Version: 1.67.0
 Depends: boost-config, boost-integer, boost-mpl, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost polygon module
+Description: d
 Status: install ok installed
 
 Package: boost-io
@@ -410,7 +410,7 @@ Version: 1.67.0
 Depends: boost-detail, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost io module
+Description: d
 Status: install ok installed
 
 Package: boost-random
@@ -418,7 +418,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-compatibility, boost-config, boost-core, boost-detail, boost-integer, boost-io, boost-math, boost-modular-build-helper, boost-mpl, boost-range, boost-static-assert, boost-system, boost-throw-exception, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost random module
+Description: d
 Status: install ok installed
 
 Package: boost-rational
@@ -426,7 +426,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-integer, boost-static-assert, boost-throw-exception, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost rational module
+Description: d
 Status: install ok installed
 
 Package: boost-multiprecision
@@ -434,7 +434,7 @@ Version: 1.67.0
 Depends: boost-array, boost-assert, boost-config, boost-detail, boost-functional, boost-integer, boost-lexical-cast, boost-math, boost-mpl, boost-random, boost-rational, boost-smart-ptr, boost-static-assert, boost-throw-exception, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost multiprecision module
+Description: d
 Status: install ok installed
 
 Package: boost-qvm
@@ -442,7 +442,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-exception, boost-static-assert, boost-throw-exception, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost qvm module
+Description: d
 Status: install ok installed
 
 Package: boost-endian
@@ -450,14 +450,14 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-core, boost-integer, boost-predef, boost-static-assert, boost-system, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost endian module
+Description: d
 Status: install ok installed
 
 Package: bzip2
 Version: 1.0.6-2
 Architecture: x64-windows
 Multi-Arch: same
-Description: High-quality data compressor.
+Description: d
 Status: install ok installed
 
 Package: boost-iostreams
@@ -465,7 +465,7 @@ Version: 1.67.0-1
 Depends: boost-assert, boost-bind, boost-build, boost-config, boost-core, boost-detail, boost-function, boost-integer, boost-iterator, boost-modular-build-helper, boost-mpl, boost-preprocessor, boost-range, boost-regex, boost-smart-ptr, boost-static-assert, boost-throw-exception, boost-type-traits, boost-utility, boost-vcpkg-helpers, bzip2, zlib, liblzma
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost iostreams module
+Description: d
 Status: install ok installed
 
 Package: boost-ratio
@@ -473,7 +473,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-integer, boost-mpl, boost-rational, boost-static-assert, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost ratio module
+Description: d
 Status: install ok installed
 
 Package: boost-chrono
@@ -481,7 +481,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-config, boost-detail, boost-integer, boost-modular-build-helper, boost-move, boost-mpl, boost-predef, boost-ratio, boost-static-assert, boost-system, boost-throw-exception, boost-typeof, boost-type-traits, boost-utility, boost-vcpkg-helpers, boost-winapi
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost chrono module
+Description: d
 Status: install ok installed
 
 Package: boost-tokenizer
@@ -489,7 +489,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-detail, boost-iterator, boost-mpl, boost-throw-exception, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost tokenizer module
+Description: d
 Status: install ok installed
 
 Package: boost-date-time
@@ -497,7 +497,7 @@ Version: 1.67.0
 Depends: boost-algorithm, boost-assert, boost-build, boost-compatibility, boost-config, boost-core, boost-detail, boost-integer, boost-io, boost-lexical-cast, boost-math, boost-modular-build-helper, boost-mpl, boost-numeric-conversion, boost-range, boost-smart-ptr, boost-static-assert, boost-throw-exception, boost-tokenizer, boost-type-traits, boost-utility, boost-vcpkg-helpers, boost-winapi
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost date_time module
+Description: d
 Status: install ok installed
 
 Package: boost-thread
@@ -505,7 +505,7 @@ Version: 1.67.0
 Depends: boost-algorithm, boost-assert, boost-atomic, boost-bind, boost-build, boost-chrono, boost-concept-check, boost-config, boost-container, boost-core, boost-date-time, boost-detail, boost-exception, boost-function, boost-functional, boost-integer, boost-intrusive, boost-io, boost-lexical-cast, boost-math, boost-modular-build-helper, boost-move, boost-mpl, boost-optional, boost-predef, boost-preprocessor, boost-smart-ptr, boost-static-assert, boost-system, boost-throw-exception, boost-tuple, boost-type-traits, boost-utility, boost-vcpkg-helpers, boost-winapi
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost thread module
+Description: d
 Status: install ok installed
 
 Package: boost-locale
@@ -513,7 +513,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-config, boost-function, boost-integer, boost-iterator, boost-modular-build-helper, boost-smart-ptr, boost-static-assert, boost-thread, boost-type-traits, boost-unordered, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost locale module
+Description: d
 Status: install ok installed
 
 Package: boost-filesystem
@@ -521,7 +521,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-config, boost-detail, boost-functional, boost-integer, boost-io, boost-iterator, boost-modular-build-helper, boost-range, boost-smart-ptr, boost-static-assert, boost-system, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost filesystem module
+Description: d
 Status: install ok installed
 
 Package: boost-foreach
@@ -529,7 +529,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-iterator, boost-mpl, boost-range, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost foreach module
+Description: d
 Status: install ok installed
 
 Package: boost-proto
@@ -537,7 +537,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-fusion, boost-mpl, boost-preprocessor, boost-range, boost-static-assert, boost-typeof, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost proto module
+Description: d
 Status: install ok installed
 
 Package: boost-phoenix
@@ -545,7 +545,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-bind, boost-config, boost-core, boost-detail, boost-function, boost-fusion, boost-mpl, boost-predef, boost-preprocessor, boost-proto, boost-range, boost-smart-ptr, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost phoenix module
+Description: d
 Status: install ok installed
 
 Package: boost-pool
@@ -553,7 +553,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-compatibility, boost-config, boost-detail, boost-integer, boost-thread, boost-throw-exception, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost pool module
+Description: d
 Status: install ok installed
 
 Package: boost-tti
@@ -561,7 +561,7 @@ Version: 1.67.0
 Depends: boost-config, boost-detail, boost-function-types, boost-mpl, boost-preprocessor, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost tti module
+Description: d
 Status: install ok installed
 
 Package: boost-variant
@@ -569,7 +569,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-bind, boost-config, boost-core, boost-detail, boost-functional, boost-integer, boost-move, boost-mpl, boost-preprocessor, boost-static-assert, boost-throw-exception, boost-type-index, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost variant module
+Description: d
 Status: install ok installed
 
 Package: boost-spirit
@@ -577,7 +577,7 @@ Version: 1.67.0
 Depends: boost-algorithm, boost-array, boost-assert, boost-compatibility, boost-concept-check, boost-config, boost-core, boost-detail, boost-endian, boost-filesystem, boost-foreach, boost-function, boost-function-types, boost-fusion, boost-integer, boost-io, boost-iostreams, boost-iterator, boost-lexical-cast, boost-locale, boost-math, boost-move, boost-mpl, boost-optional, boost-phoenix, boost-pool, boost-preprocessor, boost-proto, boost-range, boost-regex, boost-smart-ptr, boost-static-assert, boost-thread, boost-throw-exception, boost-tti, boost-typeof, boost-type-traits, boost-unordered, boost-utility, boost-variant, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost spirit module
+Description: d
 Status: install ok installed
 
 Package: boost-serialization
@@ -585,7 +585,7 @@ Version: 1.67.0
 Depends: boost-array, boost-assert, boost-build, boost-compatibility, boost-config, boost-core, boost-detail, boost-function, boost-integer, boost-io, boost-iterator, boost-modular-build-helper, boost-move, boost-mpl, boost-optional, boost-preprocessor, boost-smart-ptr, boost-spirit, boost-static-assert, boost-type-traits, boost-unordered, boost-utility, boost-variant, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost serialization module
+Description: d
 Status: install ok installed
 
 Package: boost-geometry
@@ -593,7 +593,7 @@ Version: 1.67.0
 Depends: boost-algorithm, boost-array, boost-assert, boost-concept-check, boost-config, boost-container, boost-core, boost-detail, boost-function-types, boost-fusion, boost-integer, boost-iterator, boost-lexical-cast, boost-math, boost-move, boost-mpl, boost-multiprecision, boost-numeric-conversion, boost-polygon, boost-qvm, boost-range, boost-rational, boost-serialization, boost-smart-ptr, boost-static-assert, boost-throw-exception, boost-tokenizer, boost-tuple, boost-type-traits, boost-utility, boost-variant, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost geometry module
+Description: d
 Status: install ok installed
 
 Package: boost-any
@@ -601,7 +601,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-mpl, boost-static-assert, boost-throw-exception, boost-type-index, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost any module
+Description: d
 Status: install ok installed
 
 Package: boost-multi-index
@@ -609,7 +609,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-bind, boost-compatibility, boost-config, boost-core, boost-detail, boost-foreach, boost-functional, boost-integer, boost-iterator, boost-move, boost-mpl, boost-preprocessor, boost-serialization, boost-static-assert, boost-throw-exception, boost-tuple, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost multi_index module
+Description: d
 Status: install ok installed
 
 Package: boost-property-map
@@ -617,7 +617,7 @@ Version: 1.67.0
 Depends: boost-any, boost-assert, boost-bind, boost-concept-check, boost-config, boost-core, boost-detail, boost-function, boost-integer, boost-iterator, boost-lexical-cast, boost-math, boost-mpl, boost-multi-index, boost-optional, boost-serialization, boost-smart-ptr, boost-static-assert, boost-throw-exception, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost property_map module
+Description: d
 Status: install ok installed
 
 Package: boost-bimap
@@ -625,7 +625,7 @@ Version: 1.67.0
 Depends: boost-concept-check, boost-config, boost-functional, boost-iterator, boost-lambda, boost-mpl, boost-multi-index, boost-preprocessor, boost-property-map, boost-serialization, boost-static-assert, boost-throw-exception, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost bimap module
+Description: d
 Status: install ok installed
 
 Package: boost-format
@@ -633,7 +633,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-compatibility, boost-config, boost-core, boost-detail, boost-optional, boost-smart-ptr, boost-throw-exception, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost format module
+Description: d
 Status: install ok installed
 
 Package: boost-property-tree
@@ -641,7 +641,7 @@ Version: 1.67.0
 Depends: boost-any, boost-assert, boost-bind, boost-compatibility, boost-config, boost-core, boost-format, boost-iterator, boost-mpl, boost-multi-index, boost-optional, boost-range, boost-serialization, boost-static-assert, boost-throw-exception, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost property_tree module
+Description: d
 Status: install ok installed
 
 Package: boost-conversion
@@ -649,7 +649,7 @@ Version: 1.67.0
 Depends: boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost conversion module
+Description: d
 Status: install ok installed
 
 Package: boost-parameter
@@ -657,7 +657,7 @@ Version: 1.67.0
 Depends: boost-detail, boost-mpl, boost-preprocessor, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost parameter module
+Description: d
 Status: install ok installed
 
 Package: boost-timer
@@ -665,7 +665,7 @@ Version: 1.67.0
 Depends: boost-build, boost-chrono, boost-compatibility, boost-config, boost-core, boost-integer, boost-io, boost-modular-build-helper, boost-system, boost-throw-exception, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost timer module
+Description: d
 Status: install ok installed
 
 Package: boost-test
@@ -673,7 +673,7 @@ Version: 1.67.0-2
 Depends: boost-algorithm, boost-assert, boost-bind, boost-build, boost-compatibility, boost-config, boost-core, boost-detail, boost-exception, boost-function, boost-io, boost-iterator, boost-modular-build-helper, boost-mpl, boost-numeric-conversion, boost-optional, boost-preprocessor, boost-smart-ptr, boost-static-assert, boost-timer, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost test module
+Description: d
 Status: install ok installed
 
 Package: boost-xpressive
@@ -681,7 +681,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-compatibility, boost-config, boost-conversion, boost-core, boost-detail, boost-exception, boost-integer, boost-iterator, boost-lexical-cast, boost-math, boost-mpl, boost-numeric-conversion, boost-optional, boost-preprocessor, boost-proto, boost-range, boost-smart-ptr, boost-static-assert, boost-throw-exception, boost-typeof, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost xpressive module
+Description: d
 Status: install ok installed
 
 Package: boost-graph
@@ -689,7 +689,7 @@ Version: 1.67.0
 Depends: boost-algorithm, boost-any, boost-array, boost-assert, boost-bimap, boost-bind, boost-build, boost-compatibility, boost-concept-check, boost-config, boost-conversion, boost-core, boost-detail, boost-foreach, boost-function, boost-functional, boost-integer, boost-iterator, boost-lexical-cast, boost-math, boost-modular-build-helper, boost-move, boost-mpl, boost-multi-index, boost-optional, boost-parameter, boost-preprocessor, boost-property-map, boost-property-tree, boost-random, boost-range, boost-regex, boost-serialization, boost-smart-ptr, boost-spirit, boost-static-assert, boost-test, boost-throw-exception, boost-tti, boost-tuple, boost-typeof, boost-type-traits, boost-unordered, boost-utility, boost-vcpkg-helpers, boost-xpressive
 Architecture: x64-windows
 Multi-Arch: same
-Description: Boost graph module
+Description: d
 Status: install ok installed
 
 Package: libmysql
@@ -697,14 +697,14 @@ Version: 8.0.4-2
 Depends: boost-algorithm, boost-geometry, boost-optional, boost-functional, boost-graph, openssl, icu, libevent, liblzma, lz4, zlib
 Architecture: x64-windows
 Multi-Arch: same
-Description: A MySQL client library for C development.
+Description: d
 Status: install ok installed
 
 Package: boost-vcpkg-helpers
 Version: 4
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: a set of vcpkg-internal scripts used to modularize boost
+Description: d
 Status: install ok installed
 
 Package: boost-config
@@ -712,7 +712,7 @@ Version: 1.67.0
 Depends: boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost config module
+Description: d
 Status: install ok installed
 
 Package: boost-compatibility
@@ -720,7 +720,7 @@ Version: 1.67.0
 Depends: boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost compatibility module
+Description: d
 Status: install ok installed
 
 Package: boost-detail
@@ -728,7 +728,7 @@ Version: 1.67.0
 Depends: boost-compatibility, boost-config, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost detail module
+Description: d
 Status: install ok installed
 
 Package: boost-modular-build-helper
@@ -742,7 +742,7 @@ Version: 1.67.0
 Depends: boost-config, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost assert module
+Description: d
 Status: install ok installed
 
 Package: boost-throw-exception
@@ -750,7 +750,7 @@ Version: 1.67.0
 Depends: boost-config, boost-detail, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost throw_exception module
+Description: d
 Status: install ok installed
 
 Package: boost-core
@@ -758,7 +758,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost core module
+Description: d
 Status: install ok installed
 
 Package: boost-preprocessor
@@ -766,7 +766,7 @@ Version: 1.67.0
 Depends: boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost preprocessor module
+Description: d
 Status: install ok installed
 
 Package: boost-static-assert
@@ -774,7 +774,7 @@ Version: 1.67.0
 Depends: boost-config, boost-detail, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost static_assert module
+Description: d
 Status: install ok installed
 
 Package: boost-integer
@@ -782,7 +782,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-compatibility, boost-config, boost-core, boost-detail, boost-static-assert, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost integer module
+Description: d
 Status: install ok installed
 
 Package: boost-type-traits
@@ -790,7 +790,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-static-assert, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost type_traits module
+Description: d
 Status: install ok installed
 
 Package: boost-utility
@@ -798,7 +798,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-integer, boost-preprocessor, boost-static-assert, boost-throw-exception, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost utility module
+Description: d
 Status: install ok installed
 
 Package: boost-predef
@@ -806,7 +806,7 @@ Version: 1.67.0
 Depends: boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost predef module
+Description: d
 Status: install ok installed
 
 Package: boost-winapi
@@ -814,14 +814,14 @@ Version: 1.67.0
 Depends: boost-config, boost-integer, boost-predef, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost winapi module
+Description: d
 Status: install ok installed
 
 Package: boost-build
 Version: 1.67.0
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost.Build
+Description: d
 Status: install ok installed
 
 Package: boost-system
@@ -829,7 +829,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-config, boost-core, boost-integer, boost-modular-build-helper, boost-predef, boost-utility, boost-vcpkg-helpers, boost-winapi
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost system module
+Description: d
 Status: install ok installed
 
 Package: boost-move
@@ -837,14 +837,14 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-detail, boost-integer, boost-static-assert, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost move module
+Description: d
 Status: install ok installed
 
 Package: liblzma
 Version: 5.2.3-2
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Compression library with an API similar to that of zlib.
+Description: d
 Status: install ok installed
 
 Package: boost-mpl
@@ -852,7 +852,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-predef, boost-preprocessor, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost mpl module
+Description: d
 Status: install ok installed
 
 Package: boost-concept-check
@@ -860,7 +860,7 @@ Version: 1.67.0
 Depends: boost-config, boost-mpl, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost concept_check module
+Description: d
 Status: install ok installed
 
 Package: boost-array
@@ -868,7 +868,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-core, boost-detail, boost-static-assert, boost-throw-exception, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost array module
+Description: d
 Status: install ok installed
 
 Package: boost-smart-ptr
@@ -876,7 +876,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-core, boost-detail, boost-integer, boost-move, boost-predef, boost-static-assert, boost-throw-exception, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost smart_ptr module
+Description: d
 Status: install ok installed
 
 Package: boost-tuple
@@ -884,7 +884,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-static-assert, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost tuple module
+Description: d
 Status: install ok installed
 
 Package: boost-exception
@@ -892,7 +892,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-config, boost-core, boost-modular-build-helper, boost-smart-ptr, boost-tuple, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost exception module
+Description: d
 Status: install ok installed
 
 Package: boost-bind
@@ -900,7 +900,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost bind module
+Description: d
 Status: install ok installed
 
 Package: boost-typeof
@@ -908,7 +908,7 @@ Version: 1.67.0
 Depends: boost-config, boost-mpl, boost-preprocessor, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost typeof module
+Description: d
 Status: install ok installed
 
 Package: boost-container-hash
@@ -916,7 +916,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-compatibility, boost-config, boost-core, boost-detail, boost-integer, boost-static-assert, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost container_hash module
+Description: d
 Status: install ok installed
 
 Package: boost-type-index
@@ -924,7 +924,7 @@ Version: 1.67.0
 Depends: boost-config, boost-container-hash, boost-core, boost-mpl, boost-preprocessor, boost-smart-ptr, boost-static-assert, boost-throw-exception, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost type_index module
+Description: d
 Status: install ok installed
 
 Package: boost-function
@@ -932,7 +932,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-core, boost-detail, boost-integer, boost-mpl, boost-preprocessor, boost-type-index, boost-typeof, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost function module
+Description: d
 Status: install ok installed
 
 Package: boost-functional
@@ -940,7 +940,7 @@ Version: 1.67.0
 Depends: boost-config, boost-mpl, boost-typeof, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost functional module
+Description: d
 Status: install ok installed
 
 Package: boost-function-types
@@ -948,7 +948,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-mpl, boost-preprocessor, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost function_types module
+Description: d
 Status: install ok installed
 
 Package: boost-fusion
@@ -956,7 +956,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-functional, boost-function-types, boost-mpl, boost-preprocessor, boost-static-assert, boost-tuple, boost-typeof, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost fusion module
+Description: d
 Status: install ok installed
 
 Package: boost-optional
@@ -964,7 +964,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-core, boost-detail, boost-move, boost-mpl, boost-static-assert, boost-throw-exception, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost optional module
+Description: d
 Status: install ok installed
 
 Package: boost-iterator
@@ -972,7 +972,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-compatibility, boost-concept-check, boost-config, boost-core, boost-detail, boost-function-types, boost-fusion, boost-mpl, boost-optional, boost-static-assert, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost iterator module
+Description: d
 Status: install ok installed
 
 Package: boost-regex
@@ -980,7 +980,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-compatibility, boost-concept-check, boost-config, boost-container-hash, boost-core, boost-detail, boost-functional, boost-integer, boost-iterator, boost-modular-build-helper, boost-mpl, boost-smart-ptr, boost-static-assert, boost-throw-exception, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost regex module
+Description: d
 Status: install ok installed
 
 Package: boost-range
@@ -988,7 +988,7 @@ Version: 1.67.0
 Depends: boost-array, boost-assert, boost-concept-check, boost-config, boost-core, boost-detail, boost-functional, boost-integer, boost-iterator, boost-mpl, boost-optional, boost-preprocessor, boost-regex, boost-static-assert, boost-tuple, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost range module
+Description: d
 Status: install ok installed
 
 Package: boost-intrusive
@@ -996,7 +996,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-core, boost-functional, boost-move, boost-static-assert, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost intrusive module
+Description: d
 Status: install ok installed
 
 Package: boost-container
@@ -1004,7 +1004,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-config, boost-core, boost-functional, boost-integer, boost-intrusive, boost-modular-build-helper, boost-move, boost-static-assert, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost container module
+Description: d
 Status: install ok installed
 
 Package: boost-unordered
@@ -1012,7 +1012,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-compatibility, boost-config, boost-container, boost-core, boost-detail, boost-functional, boost-move, boost-predef, boost-preprocessor, boost-smart-ptr, boost-throw-exception, boost-tuple, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost unordered module
+Description: d
 Status: install ok installed
 
 Package: boost-algorithm
@@ -1020,14 +1020,14 @@ Version: 1.67.0
 Depends: boost-array, boost-assert, boost-bind, boost-concept-check, boost-config, boost-core, boost-detail, boost-exception, boost-function, boost-iterator, boost-mpl, boost-range, boost-regex, boost-static-assert, boost-throw-exception, boost-tuple, boost-type-traits, boost-unordered, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost algorithm module
+Description: d
 Status: install ok installed
 
 Package: icu
 Version: 61.1-1
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Mature and widely used Unicode and localization library.
+Description: d
 Status: install ok installed
 
 Package: boost-atomic
@@ -1035,7 +1035,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-config, boost-integer, boost-modular-build-helper, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost atomic module
+Description: d
 Status: install ok installed
 
 Package: boost-lambda
@@ -1043,7 +1043,7 @@ Version: 1.67.0
 Depends: boost-bind, boost-config, boost-detail, boost-mpl, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost lambda module
+Description: d
 Status: install ok installed
 
 Package: boost-numeric-conversion
@@ -1051,7 +1051,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-integer, boost-preprocessor, boost-throw-exception, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost numeric_conversion module
+Description: d
 Status: install ok installed
 
 Package: boost-lexical-cast
@@ -1059,7 +1059,7 @@ Version: 1.67.0
 Depends: boost-array, boost-assert, boost-compatibility, boost-config, boost-container, boost-core, boost-detail, boost-integer, boost-mpl, boost-numeric-conversion, boost-range, boost-static-assert, boost-throw-exception, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost lexical_cast module
+Description: d
 Status: install ok installed
 
 Package: boost-math
@@ -1067,7 +1067,7 @@ Version: 1.67.0
 Depends: boost-array, boost-assert, boost-atomic, boost-build, boost-compatibility, boost-concept-check, boost-config, boost-core, boost-detail, boost-fusion, boost-integer, boost-lambda, boost-lexical-cast, boost-modular-build-helper, boost-mpl, boost-predef, boost-range, boost-static-assert, boost-throw-exception, boost-tuple, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost math module
+Description: d
 Status: install ok installed
 
 Package: boost-polygon
@@ -1075,7 +1075,7 @@ Version: 1.67.0
 Depends: boost-config, boost-integer, boost-mpl, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost polygon module
+Description: d
 Status: install ok installed
 
 Package: boost-io
@@ -1083,7 +1083,7 @@ Version: 1.67.0
 Depends: boost-detail, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost io module
+Description: d
 Status: install ok installed
 
 Package: boost-random
@@ -1091,7 +1091,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-compatibility, boost-config, boost-core, boost-detail, boost-integer, boost-io, boost-math, boost-modular-build-helper, boost-mpl, boost-range, boost-static-assert, boost-system, boost-throw-exception, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost random module
+Description: d
 Status: install ok installed
 
 Package: boost-rational
@@ -1099,7 +1099,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-integer, boost-static-assert, boost-throw-exception, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost rational module
+Description: d
 Status: install ok installed
 
 Package: boost-multiprecision
@@ -1107,7 +1107,7 @@ Version: 1.67.0
 Depends: boost-array, boost-assert, boost-config, boost-detail, boost-functional, boost-integer, boost-lexical-cast, boost-math, boost-mpl, boost-random, boost-rational, boost-smart-ptr, boost-static-assert, boost-throw-exception, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost multiprecision module
+Description: d
 Status: install ok installed
 
 Package: boost-qvm
@@ -1115,7 +1115,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-exception, boost-static-assert, boost-throw-exception, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost qvm module
+Description: d
 Status: install ok installed
 
 Package: boost-endian
@@ -1123,21 +1123,21 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-core, boost-integer, boost-predef, boost-static-assert, boost-system, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost endian module
+Description: d
 Status: install ok installed
 
 Package: bzip2
 Version: 1.0.6-2
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: High-quality data compressor.
+Description: d
 Status: install ok installed
 
 Package: zlib
 Version: 1.2.11-3
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: A compression library
+Description: d
 Status: install ok installed
 
 Package: boost-iostreams
@@ -1145,7 +1145,7 @@ Version: 1.67.0-1
 Depends: boost-assert, boost-bind, boost-build, boost-config, boost-core, boost-detail, boost-function, boost-integer, boost-iterator, boost-modular-build-helper, boost-mpl, boost-preprocessor, boost-range, boost-regex, boost-smart-ptr, boost-static-assert, boost-throw-exception, boost-type-traits, boost-utility, boost-vcpkg-helpers, bzip2, zlib, liblzma
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost iostreams module
+Description: d
 Status: install ok installed
 
 Package: boost-ratio
@@ -1153,7 +1153,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-integer, boost-mpl, boost-rational, boost-static-assert, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost ratio module
+Description: d
 Status: install ok installed
 
 Package: boost-chrono
@@ -1161,7 +1161,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-config, boost-detail, boost-integer, boost-modular-build-helper, boost-move, boost-mpl, boost-predef, boost-ratio, boost-static-assert, boost-system, boost-throw-exception, boost-typeof, boost-type-traits, boost-utility, boost-vcpkg-helpers, boost-winapi
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost chrono module
+Description: d
 Status: install ok installed
 
 Package: boost-tokenizer
@@ -1169,7 +1169,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-config, boost-detail, boost-iterator, boost-mpl, boost-throw-exception, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost tokenizer module
+Description: d
 Status: install ok installed
 
 Package: boost-date-time
@@ -1177,7 +1177,7 @@ Version: 1.67.0
 Depends: boost-algorithm, boost-assert, boost-build, boost-compatibility, boost-config, boost-core, boost-detail, boost-integer, boost-io, boost-lexical-cast, boost-math, boost-modular-build-helper, boost-mpl, boost-numeric-conversion, boost-range, boost-smart-ptr, boost-static-assert, boost-throw-exception, boost-tokenizer, boost-type-traits, boost-utility, boost-vcpkg-helpers, boost-winapi
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost date_time module
+Description: d
 Status: install ok installed
 
 Package: boost-thread
@@ -1185,7 +1185,7 @@ Version: 1.67.0
 Depends: boost-algorithm, boost-assert, boost-atomic, boost-bind, boost-build, boost-chrono, boost-concept-check, boost-config, boost-container, boost-core, boost-date-time, boost-detail, boost-exception, boost-function, boost-functional, boost-integer, boost-intrusive, boost-io, boost-lexical-cast, boost-math, boost-modular-build-helper, boost-move, boost-mpl, boost-optional, boost-predef, boost-preprocessor, boost-smart-ptr, boost-static-assert, boost-system, boost-throw-exception, boost-tuple, boost-type-traits, boost-utility, boost-vcpkg-helpers, boost-winapi
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost thread module
+Description: d
 Status: install ok installed
 
 Package: boost-locale
@@ -1193,7 +1193,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-config, boost-function, boost-integer, boost-iterator, boost-modular-build-helper, boost-smart-ptr, boost-static-assert, boost-thread, boost-type-traits, boost-unordered, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost locale module
+Description: d
 Status: install ok installed
 
 Package: boost-filesystem
@@ -1201,7 +1201,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-build, boost-config, boost-detail, boost-functional, boost-integer, boost-io, boost-iterator, boost-modular-build-helper, boost-range, boost-smart-ptr, boost-static-assert, boost-system, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost filesystem module
+Description: d
 Status: install ok installed
 
 Package: boost-foreach
@@ -1209,7 +1209,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-iterator, boost-mpl, boost-range, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost foreach module
+Description: d
 Status: install ok installed
 
 Package: boost-proto
@@ -1217,7 +1217,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-detail, boost-fusion, boost-mpl, boost-preprocessor, boost-range, boost-static-assert, boost-typeof, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost proto module
+Description: d
 Status: install ok installed
 
 Package: boost-phoenix
@@ -1225,7 +1225,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-bind, boost-config, boost-core, boost-detail, boost-function, boost-fusion, boost-mpl, boost-predef, boost-preprocessor, boost-proto, boost-range, boost-smart-ptr, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost phoenix module
+Description: d
 Status: install ok installed
 
 Package: boost-pool
@@ -1233,7 +1233,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-compatibility, boost-config, boost-detail, boost-integer, boost-thread, boost-throw-exception, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost pool module
+Description: d
 Status: install ok installed
 
 Package: boost-tti
@@ -1241,7 +1241,7 @@ Version: 1.67.0
 Depends: boost-config, boost-detail, boost-function-types, boost-mpl, boost-preprocessor, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost tti module
+Description: d
 Status: install ok installed
 
 Package: boost-variant
@@ -1249,7 +1249,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-bind, boost-config, boost-core, boost-detail, boost-functional, boost-integer, boost-move, boost-mpl, boost-preprocessor, boost-static-assert, boost-throw-exception, boost-type-index, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost variant module
+Description: d
 Status: install ok installed
 
 Package: boost-spirit
@@ -1257,7 +1257,7 @@ Version: 1.67.0
 Depends: boost-algorithm, boost-array, boost-assert, boost-compatibility, boost-concept-check, boost-config, boost-core, boost-detail, boost-endian, boost-filesystem, boost-foreach, boost-function, boost-function-types, boost-fusion, boost-integer, boost-io, boost-iostreams, boost-iterator, boost-lexical-cast, boost-locale, boost-math, boost-move, boost-mpl, boost-optional, boost-phoenix, boost-pool, boost-preprocessor, boost-proto, boost-range, boost-regex, boost-smart-ptr, boost-static-assert, boost-thread, boost-throw-exception, boost-tti, boost-typeof, boost-type-traits, boost-unordered, boost-utility, boost-variant, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost spirit module
+Description: d
 Status: install ok installed
 
 Package: boost-serialization
@@ -1265,7 +1265,7 @@ Version: 1.67.0
 Depends: boost-array, boost-assert, boost-build, boost-compatibility, boost-config, boost-core, boost-detail, boost-function, boost-integer, boost-io, boost-iterator, boost-modular-build-helper, boost-move, boost-mpl, boost-optional, boost-preprocessor, boost-smart-ptr, boost-spirit, boost-static-assert, boost-type-traits, boost-unordered, boost-utility, boost-variant, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost serialization module
+Description: d
 Status: install ok installed
 
 Package: boost-geometry
@@ -1273,14 +1273,14 @@ Version: 1.67.0
 Depends: boost-algorithm, boost-array, boost-assert, boost-concept-check, boost-config, boost-container, boost-core, boost-detail, boost-function-types, boost-fusion, boost-integer, boost-iterator, boost-lexical-cast, boost-math, boost-move, boost-mpl, boost-multiprecision, boost-numeric-conversion, boost-polygon, boost-qvm, boost-range, boost-rational, boost-serialization, boost-smart-ptr, boost-static-assert, boost-throw-exception, boost-tokenizer, boost-tuple, boost-type-traits, boost-utility, boost-variant, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost geometry module
+Description: d
 Status: install ok installed
 
 Package: openssl
 Version: 1.0.2o-3
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: OpenSSL is an open source project that provides a robust, commercial-grade, and full-featured toolkit for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols. It is also a general-purpose cryptography library.
+Description: d
 Status: install ok installed
 
 Package: boost-any
@@ -1288,7 +1288,7 @@ Version: 1.67.0
 Depends: boost-config, boost-core, boost-mpl, boost-static-assert, boost-throw-exception, boost-type-index, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost any module
+Description: d
 Status: install ok installed
 
 Package: boost-multi-index
@@ -1296,7 +1296,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-bind, boost-compatibility, boost-config, boost-core, boost-detail, boost-foreach, boost-functional, boost-integer, boost-iterator, boost-move, boost-mpl, boost-preprocessor, boost-serialization, boost-static-assert, boost-throw-exception, boost-tuple, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost multi_index module
+Description: d
 Status: install ok installed
 
 Package: boost-property-map
@@ -1304,7 +1304,7 @@ Version: 1.67.0
 Depends: boost-any, boost-assert, boost-bind, boost-concept-check, boost-config, boost-core, boost-detail, boost-function, boost-integer, boost-iterator, boost-lexical-cast, boost-math, boost-mpl, boost-multi-index, boost-optional, boost-serialization, boost-smart-ptr, boost-static-assert, boost-throw-exception, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost property_map module
+Description: d
 Status: install ok installed
 
 Package: boost-bimap
@@ -1312,7 +1312,7 @@ Version: 1.67.0
 Depends: boost-concept-check, boost-config, boost-functional, boost-iterator, boost-lambda, boost-mpl, boost-multi-index, boost-preprocessor, boost-property-map, boost-serialization, boost-static-assert, boost-throw-exception, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost bimap module
+Description: d
 Status: install ok installed
 
 Package: boost-format
@@ -1320,7 +1320,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-compatibility, boost-config, boost-core, boost-detail, boost-optional, boost-smart-ptr, boost-throw-exception, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost format module
+Description: d
 Status: install ok installed
 
 Package: boost-property-tree
@@ -1328,7 +1328,7 @@ Version: 1.67.0
 Depends: boost-any, boost-assert, boost-bind, boost-compatibility, boost-config, boost-core, boost-format, boost-iterator, boost-mpl, boost-multi-index, boost-optional, boost-range, boost-serialization, boost-static-assert, boost-throw-exception, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost property_tree module
+Description: d
 Status: install ok installed
 
 Package: boost-conversion
@@ -1336,7 +1336,7 @@ Version: 1.67.0
 Depends: boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost conversion module
+Description: d
 Status: install ok installed
 
 Package: boost-parameter
@@ -1344,7 +1344,7 @@ Version: 1.67.0
 Depends: boost-detail, boost-mpl, boost-preprocessor, boost-type-traits, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost parameter module
+Description: d
 Status: install ok installed
 
 Package: boost-timer
@@ -1352,7 +1352,7 @@ Version: 1.67.0
 Depends: boost-build, boost-chrono, boost-compatibility, boost-config, boost-core, boost-integer, boost-io, boost-modular-build-helper, boost-system, boost-throw-exception, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost timer module
+Description: d
 Status: install ok installed
 
 Package: boost-test
@@ -1360,7 +1360,7 @@ Version: 1.67.0-2
 Depends: boost-algorithm, boost-assert, boost-bind, boost-build, boost-compatibility, boost-config, boost-core, boost-detail, boost-exception, boost-function, boost-io, boost-iterator, boost-modular-build-helper, boost-mpl, boost-numeric-conversion, boost-optional, boost-preprocessor, boost-smart-ptr, boost-static-assert, boost-timer, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost test module
+Description: d
 Status: install ok installed
 
 Package: boost-xpressive
@@ -1368,7 +1368,7 @@ Version: 1.67.0
 Depends: boost-assert, boost-compatibility, boost-config, boost-conversion, boost-core, boost-detail, boost-exception, boost-integer, boost-iterator, boost-lexical-cast, boost-math, boost-mpl, boost-numeric-conversion, boost-optional, boost-preprocessor, boost-proto, boost-range, boost-smart-ptr, boost-static-assert, boost-throw-exception, boost-typeof, boost-type-traits, boost-utility, boost-vcpkg-helpers
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost xpressive module
+Description: d
 Status: install ok installed
 
 Package: boost-graph
@@ -1376,7 +1376,7 @@ Version: 1.67.0
 Depends: boost-algorithm, boost-any, boost-array, boost-assert, boost-bimap, boost-bind, boost-build, boost-compatibility, boost-concept-check, boost-config, boost-conversion, boost-core, boost-detail, boost-foreach, boost-function, boost-functional, boost-integer, boost-iterator, boost-lexical-cast, boost-math, boost-modular-build-helper, boost-move, boost-mpl, boost-multi-index, boost-optional, boost-parameter, boost-preprocessor, boost-property-map, boost-property-tree, boost-random, boost-range, boost-regex, boost-serialization, boost-smart-ptr, boost-spirit, boost-static-assert, boost-test, boost-throw-exception, boost-tti, boost-tuple, boost-typeof, boost-type-traits, boost-unordered, boost-utility, boost-vcpkg-helpers, boost-xpressive
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Boost graph module
+Description: d
 Status: install ok installed
 
 Package: libevent
@@ -1384,14 +1384,14 @@ Version: 2.1.8-3
 Depends: openssl
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: An event notification library
+Description: d
 Status: install ok installed
 
 Package: lz4
 Version: 1.8.2
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: Lossless compression algorithm, providing compression speed at 400 MB/s per core.
+Description: d
 Status: install ok installed
 
 Package: libmysql
@@ -1399,21 +1399,21 @@ Version: 8.0.4-2
 Depends: boost-algorithm, boost-geometry, boost-optional, boost-functional, boost-graph, openssl, icu, libevent, liblzma, lz4, zlib
 Architecture: x64-windows-static
 Multi-Arch: same
-Description: A MySQL client library for C development.
+Description: d
 Status: install ok installed
 
 Package: zlib
 Version: 1.2.11-3
 Architecture: x86-windows
 Multi-Arch: same
-Description: A compression library
+Description: d
 Status: install ok installed
 
 Package: bzip2
 Version: 1.0.6-2
 Architecture: x86-windows
 Multi-Arch: same
-Description: High-quality data compressor.
+Description: d
 Status: install ok installed
 
 Package: libpng
@@ -1421,7 +1421,7 @@ Version: 1.6.35
 Depends: zlib
 Architecture: x86-windows
 Multi-Arch: same
-Description: libpng is a library implementing an interface for reading and writing PNG (Portable Network Graphics) format files.
+Description: d
 Status: install ok installed
 
 Package: freetype
@@ -1429,14 +1429,14 @@ Version: 2.8.1-3
 Depends: zlib, bzip2, libpng
 Architecture: x86-windows
 Multi-Arch: same
-Description: A library to render fonts.
+Description: d
 Status: install ok installed
 
 Package: ragel
 Version: 6.10-1
 Architecture: x86-windows
 Multi-Arch: same
-Description: Ragel State Machine Compiler
+Description: d
 Status: install ok installed
 
 Package: harfbuzz
@@ -1444,21 +1444,21 @@ Version: 1.8.4
 Depends: freetype, ragel
 Architecture: x86-windows
 Multi-Arch: same
-Description: HarfBuzz OpenType text shaping engine
+Description: d
 Status: install ok installed
 
 Package: harfbuzz
 Feature: ucdn
 Architecture: x86-windows
 Multi-Arch: same
-Description: Builtin (UCDN) Unicode callbacks support
+Description: d
 Status: install ok installed
 
 Package: icu
 Version: 61.1-1
 Architecture: x86-windows
 Multi-Arch: same
-Description: Mature and widely used Unicode and localization library.
+Description: d
 Status: install ok installed
 
 Package: harfbuzz
@@ -1466,21 +1466,21 @@ Feature: icu
 Depends: icu
 Architecture: x86-windows
 Multi-Arch: same
-Description: icu support for harfbuzz
+Description: d
 Status: install ok installed
 
 Package: ragel
 Version: 6.10-1
 Architecture: x64-osx
 Multi-Arch: same
-Description: Ragel State Machine Compiler
+Description: d
 Status: install ok installed
 
 Package: zlib
 Version: 1.2.11-3
 Architecture: x64-osx
 Multi-Arch: same
-Description: A compression library
+Description: d
 Status: install ok installed
 
 Package: libpng
@@ -1488,14 +1488,14 @@ Version: 1.6.35
 Depends: zlib
 Architecture: x64-osx
 Multi-Arch: same
-Description: libpng is a library implementing an interface for reading and writing PNG (Portable Network Graphics) format files.
+Description: d
 Status: install ok installed
 
 Package: bzip2
 Version: 1.0.6-2
 Architecture: x64-osx
 Multi-Arch: same
-Description: High-quality data compressor.
+Description: d
 Status: install ok installed
 
 Package: freetype
@@ -1503,7 +1503,7 @@ Version: 2.8.1-3
 Depends: zlib, bzip2, libpng
 Architecture: x64-osx
 Multi-Arch: same
-Description: A library to render fonts.
+Description: d
 Status: install ok installed
 
 Package: harfbuzz
@@ -1511,28 +1511,28 @@ Version: 1.8.4
 Depends: freetype, ragel
 Architecture: x64-osx
 Multi-Arch: same
-Description: HarfBuzz OpenType text shaping engine
+Description: d
 Status: install ok installed
 
 Package: harfbuzz
 Feature: ucdn
 Architecture: x64-osx
 Multi-Arch: same
-Description: Builtin (UCDN) Unicode callbacks support
+Description: d
 Status: install ok installed
 
 Package: ragel
 Version: 6.10-1
 Architecture: arm64-ios
 Multi-Arch: same
-Description: Ragel State Machine Compiler
+Description: d
 Status: install ok installed
 
 Package: zlib
 Version: 1.2.11-3
 Architecture: arm64-ios
 Multi-Arch: same
-Description: A compression library
+Description: d
 Status: install ok installed
 
 Package: libpng
@@ -1540,14 +1540,14 @@ Version: 1.6.35
 Depends: zlib
 Architecture: arm64-ios
 Multi-Arch: same
-Description: libpng is a library implementing an interface for reading and writing PNG (Portable Network Graphics) format files.
+Description: d
 Status: install ok installed
 
 Package: bzip2
 Version: 1.0.6-2
 Architecture: arm64-ios
 Multi-Arch: same
-Description: High-quality data compressor.
+Description: d
 Status: install ok installed
 
 Package: freetype
@@ -1555,7 +1555,7 @@ Version: 2.8.1-3
 Depends: zlib, bzip2, libpng
 Architecture: arm64-ios
 Multi-Arch: same
-Description: A library to render fonts.
+Description: d
 Status: install ok installed
 
 Package: harfbuzz
@@ -1563,12 +1563,12 @@ Version: 1.8.4
 Depends: freetype, ragel
 Architecture: arm64-ios
 Multi-Arch: same
-Description: HarfBuzz OpenType text shaping engine
+Description: d
 Status: install ok installed
 
 Package: harfbuzz
 Feature: ucdn
 Architecture: arm64-ios
 Multi-Arch: same
-Description: Builtin (UCDN) Unicode callbacks support
+Description: d
 Status: install ok installed
